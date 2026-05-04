@@ -1,0 +1,23 @@
+d={'name':'lbef','age':27,'email':'lbef@gmail.com'}
+print(d)
+print(d.get('name',))
+#in case their is no key
+print(d.get('name1','key not found'))
+print(d.keys())
+print(list(d.keys()) )
+print(type(d.keys()))
+print(type(list(d.keys())))
+print(d.items())
+print(list(d.items()))
+for x,y in d.items():
+    print(x)
+    print(y)
+d1=d.copy()
+print(id(d))
+print(id(d1))
+d.pop('name')
+print(d)
+d.popitem()
+print(d)
+#d.clear()
+#print(d)

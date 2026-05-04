@@ -1,0 +1,9 @@
+l=[1,2.0,3,4,5]
+a,b,c,d,e=l
+print(l)
+print(type(l))
+print(a)
+print(type(b))
+print(c)
+print(d)
+print(e)
