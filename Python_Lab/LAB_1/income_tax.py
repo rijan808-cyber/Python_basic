@@ -1,0 +1,5 @@
+name=input("Enter the name of the employee: ")
+sal=int(input("Enter the monthly income of the employee: "))
+kid=int(input("Enter the number of kids the employee : "))
+tax=0.25*(sal*11-kid*450)
+print(f"The total income tax of employee {name} is {tax}")
